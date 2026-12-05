@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # 워크플로에서 쓰는 GitHub Actions 버전만 월 1회 확인 (npm 의존성은 보안 업데이트로만 받음)
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
