@@ -8,3 +8,7 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+    ignore:
+      # changesets/action v2는 Changesets CLI v3 전용 — CLI를 올리기 전까지 v1 유지
+      - dependency-name: changesets/action
+        update-types: ["version-update:semver-major"]
